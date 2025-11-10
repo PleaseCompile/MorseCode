@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Morse Code Studio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="page__header">
+        <h1>Morse Code Studio</h1>
+        <p>แปลงข้อความเป็นรหัสมอร์สหรือแปลงกลับได้ทันที</p>
+      </header>
+      <section class="translator">
+        <div class="translator__panel">
+          <label class="translator__label" for="text-input">ข้อความ (Text)</label>
+          <textarea
+            id="text-input"
+            class="translator__textarea"
+            placeholder="พิมพ์ข้อความภาษาอังกฤษที่นี่..."
+            spellcheck="false"
+          ></textarea>
+          <div class="translator__actions">
+            <button id="to-morse" class="btn primary">แปลงเป็นมอร์ส</button>
+            <button id="clear-text" class="btn">ล้างข้อความ</button>
+          </div>
+        </div>
+        <div class="translator__panel">
+          <label class="translator__label" for="morse-output">รหัสมอร์ส (Morse)</label>
+          <textarea
+            id="morse-output"
+            class="translator__textarea translator__textarea--morse"
+            placeholder=".- .-.. .-.. --- / .-- --- .-. .-.. -.."
+            spellcheck="false"
+          ></textarea>
+          <div class="translator__actions">
+            <button id="to-text" class="btn primary">แปลงเป็นข้อความ</button>
+            <button id="copy-morse" class="btn">คัดลอกรหัส</button>
+          </div>
+        </div>
+      </section>
+      <section class="feedback" aria-live="polite">
+        <p id="feedback-message"></p>
+      </section>
+      <section class="extra">
+        <button id="play-morse" class="btn secondary" type="button">เล่นเสียงมอร์ส</button>
+        <p class="extra__hint">
+          • ใช้เครื่องหมายทับ <code>/</code> เพื่อแบ่งคำเมื่อพิมพ์รหัสมอร์สด้วยตนเอง
+          • รองรับตัวอักษร A-Z, ตัวเลข 0-9 และสัญลักษณ์พื้นฐาน เช่น <code>, . ? !</code>
+        </p>
+      </section>
+    </main>
+    <footer class="page__footer">
+      <p>สร้างด้วยรักสำหรับการเรียนรู้รหัสมอร์ส</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
